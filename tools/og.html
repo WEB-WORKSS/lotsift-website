@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Renders src/assets/img/og-image.png (1200x630) with a headless browser. See README. Figures match the demo's sample lot L1 at default settings. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{background:#f2f3ef;font-family:"IBM Plex Sans",sans-serif;color:#121a26;position:relative}
+  .slab{position:absolute;right:0;top:0;width:540px;height:630px;background:#0e1a2b;border-radius:48px 0 0 48px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
+  .wrap{position:absolute;left:72px;top:56px;width:570px}
+  .brand{display:flex;align-items:center;gap:14px;font:800 42px/1 "Archivo",sans-serif;letter-spacing:-.02em}
+  .brand b{color:#2346b8;font-weight:800}
+  h1{font:800 70px/1.02 "Archivo",sans-serif;letter-spacing:-.035em;margin:42px 0 24px}
+  h1 em{color:#2346b8;font-style:normal}
+  p{font-size:23px;line-height:1.4;color:#2c3746;margin:0}
+  .pill{position:absolute;left:72px;bottom:54px;background:#fff;border:1px solid #d9ddd6;border-radius:10px;padding:12px 22px;font-weight:600;font-size:19px;display:flex;align-items:center;gap:12px}
+  .pill i{width:12px;height:12px;border-radius:50%;background:#f2b233;box-shadow:0 0 0 5px #fdf1d6}
+  .card{position:absolute;right:56px;top:62px;width:440px;background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+  .t{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#5d6878;margin-bottom:14px}
+  .tag{background:#0e1a2b;color:#f7c95c;border-radius:6px;padding:5px 9px;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em}
+  .lot{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+  .no{background:#f2b233;color:#1d1400;font:600 13px "IBM Plex Mono",monospace;padding:8px 10px;border-radius:6px}
+  .lot b{display:block;font-size:20px}.lot small{color:#5d6878;font-size:14px}
+  .rows{border-top:1px solid #d9ddd6}
+  .r{display:flex;justify-content:space-between;padding:9px 2px;border-bottom:1px solid #d9ddd6;font-size:16px}
+  .r span:last-child{font:600 16px "IBM Plex Mono",monospace}
+  .r.s{font-weight:700;background:#f2f3ef;padding-left:8px;padding-right:8px}
+  .max{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding:14px 16px;border-radius:12px;background:#e3e9fb}
+  .max span{font-size:15px;color:#1b2f73;font-weight:600}
+  .max b{font:600 34px "IBM Plex Mono",monospace;color:#2346b8}
+  .v{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.05em;padding:5px 9px;border-radius:6px;background:#e0f0da;color:#0f5a39;margin-top:4px;display:inline-block}
+</style></head>
+<body>
+  <div class="slab"></div>
+  <div class="wrap">
+    <div class="brand"><svg width="50" height="50" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0e1a2b"/><path d="M5.5 7.5h21l-8 9.2v6.1l-5 2.6v-8.7z" fill="#f2b233"/><path d="M9 11.5h14M12.4 15.4h7.2" stroke="#0e1a2b" stroke-width="1.5" stroke-linecap="round"/><circle cx="24.2" cy="24.2" r="4.1" fill="#3a5fd6" stroke="#0e1a2b" stroke-width="1.4"/><path d="M22.4 24.3l1.3 1.3 2.4-2.6" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lot<b>sift</b></span></div>
+    <h1>Know the real cost of every car <em>before you bid.</em></h1>
+    <p>Damage, import rules, landed cost and resale for US auction cars headed to Nigeria.</p>
+  </div>
+  <div class="pill"><i></i>In development · pilot partners wanted</div>
+  <div class="card">
+    <div class="t"><span>Lot check · Houston, TX</span><span class="tag">DEMO DATA</span></div>
+    <div class="lot"><span class="no">S-40118</span><div><b>2017 Toyota Camry SE</b><small>Front-end damage · left-hand drive · 9 years old</small></div></div>
+    <div class="rows">
+      <div class="r"><span>Landed in Lagos at $3,200</span><span>₦11.12m</span></div>
+      <div class="r"><span>Repairs, high end</span><span>₦2.00m</span></div>
+      <div class="r s"><span>All-in cost</span><span>₦13.12m</span></div>
+      <div class="r"><span>Resale, low end</span><span>₦15.50m</span></div>
+    </div>
+    <div class="max"><div><span>Max bid for a 12% margin</span><br><span class="v">WORTH BIDDING</span></div><b>$3,575</b></div>
+  </div>
+</body></html>

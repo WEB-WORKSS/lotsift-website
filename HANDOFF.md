@@ -11,7 +11,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 | **Founders** | Ayodeji Ayodele, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
 | **Domain** | `lotsift.site` | Registered in your Spaceship account on 17 Dec 2026 (an earlier check had shown it as taken, before it reached your account). Auto-renew is **off**; it expires 17 Dec 2027. It has no web records yet, so the address does not open a site until it is connected to Vercel. |
 | **Business email** | `ayodeji@lotsift.site` | Chosen by you on 20 Dec 2026. Not set up yet: create the mailbox (or forwarding) on `lotsift.site` before using it on forms or the AWS application. |
-| **Company LinkedIn** | none | Not verified. Add the URL once the page exists. |
+| **Company LinkedIn** | https://www.linkedin.com/company/lotsift/ | Shown under the founder's name, in the footer and in the structured data. Make sure the page exists at exactly this URL. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 | **Name** | Lotsift | Similar names exist in nearby fields (for example Sift, LotLinx and LeadSift). A trademark check is advisable. |
 

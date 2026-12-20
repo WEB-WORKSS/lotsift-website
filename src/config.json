@@ -15,7 +15,7 @@
     { "name": "Ayodeji Ayodele", "title": "Founder & CEO", "linkedin": "", "photo": "", "bio": "" }
   ],
 
-  "companyLinkedin": "",
+  "companyLinkedin": "https://www.linkedin.com/company/lotsift/",
 
   "formEndpoint": "",
   "_formEndpointNote": "Optional HTTPS endpoint that accepts the contact form as JSON (see infra/contact-form). Leave empty and the form opens a pre-filled email to the address above."

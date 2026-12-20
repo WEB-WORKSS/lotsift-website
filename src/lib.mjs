@@ -57,10 +57,11 @@ export const NAV = [['/product/', 'Product'], ['/how-it-works/', 'How it works']
 
 export const initials = (name) => name.split(/\s+/).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
 export function founderCards(c) {
-  return `<div class="team">${c.founders.map((f) => `
+  return `<div class="team">${c.founders.map((f, i) => `
     <article class="person">
       ${f.photo ? `<img src="${esc(f.photo)}" alt="${esc(f.name)}" width="84" height="84" loading="lazy">` : `<span class="initials" aria-hidden="true">${esc(initials(f.name))}</span>`}
       <h3>${esc(f.name)}</h3>
+      ${i === 0 && c.companyLinkedin ? `<a class="company-li" href="${esc(c.companyLinkedin)}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>Company LinkedIn</a>` : ''}
       <span class="role">${esc(f.title)}, ${esc(c.name)}</span>
       ${f.bio ? `<p>${esc(f.bio)}</p>` : ''}
       ${f.linkedin ? `<a class="arrow-link" href="${esc(f.linkedin)}" rel="noopener" target="_blank">LinkedIn profile</a>` : ''}
@@ -97,7 +98,7 @@ export function footer(c) {
         ${c.founders.length ? `<p>Founded in ${c.foundedYear} by ${founderLine(c)}.</p>` : ''}
         <p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>
         ${c.address ? `<p>${esc(c.address)}</p>` : ''}
-        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener">LinkedIn</a></p>` : ''}
+        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" target="_blank" rel="noopener noreferrer">Company LinkedIn</a></p>` : ''}
       </div>
       <div><h2>Product</h2><ul>
         <li><a href="/product/#damage-reading">Damage reading</a></li><li><a href="/product/#rule-check">Rule check</a></li><li><a href="/product/#landed-cost">Landed-cost calculator</a></li><li><a href="/product/#resale-margin">Resale and max bid</a></li><li><a href="/product/#watchlist">Watchlist and alerts</a></li><li><a href="/demo/">Live demo</a></li></ul></div>

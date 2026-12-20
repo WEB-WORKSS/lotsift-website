@@ -9,8 +9,8 @@ Change these in `src/config.json`, then run `node build.mjs`.
 | Item | Current value | Why it matters |
 |---|---|---|
 | **Founders** | Ayodeji Ayodele, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
-| **Domain** | `getlotsift.site` | A registrar check on 17 Dec 2026 showed `lotsift.site` is **taken**. `getlotsift.site`, `lotsifthq.site` and `lotsiftng.site` were **available** at US$1.98 for the first year. `getlotsift.site` is a working value and has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
-| **Business email** | `hello@getlotsift.site` | A working value only. It must be a real mailbox on that domain. |
+| **Domain** | `lotsift.site` | Registered in your Spaceship account on 17 Dec 2026 (an earlier check had shown it as taken, before it reached your account). Auto-renew is **off**; it expires 17 Dec 2027. It has no web records yet, so the address does not open a site until it is connected to Vercel. |
+| **Business email** | `hello@lotsift.site` | Not set up yet. Create the mailbox (or forwarding) on `lotsift.site` before using it on forms or the AWS application. |
 | **Company LinkedIn** | none | Not verified. Add the URL once the page exists. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 | **Name** | Lotsift | Similar names exist in nearby fields (for example Sift, LotLinx and LeadSift). A trademark check is advisable. |
@@ -81,7 +81,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 Every page and all the metadata read from `config.json`. These facts are the same everywhere:
 
-- Lotsift · www.getlotsift.site · hello@getlotsift.site
+- Lotsift · www.lotsift.site · hello@lotsift.site
 - founded 2026 · product in development · no customers · first market Nigeria
 - AWS services proposed only · prices not set · estimates are a guide; the bid is the dealer's
 

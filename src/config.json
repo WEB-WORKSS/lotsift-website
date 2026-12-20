@@ -2,8 +2,8 @@
   "_readme": "Single source of truth for company facts. Every page, the metadata and the structured data read from here. Leave a field empty and the build leaves that content off the site instead of inventing it.",
 
   "name": "Lotsift",
-  "domain": "getlotsift.site",
-  "email": "hello@getlotsift.site",
+  "domain": "lotsift.site",
+  "email": "hello@lotsift.site",
   "foundedYear": 2026,
 
   "legalName": "",
